@@ -457,6 +457,7 @@ PIE.Element = (function() {
         // These methods are all already bound to this instance so there's no need to wrap them
         // in a closure to maintain the 'this' scope object when calling them.
         me.init = init;
+        me.update = update;
         me.destroy = destroy;
     }
 

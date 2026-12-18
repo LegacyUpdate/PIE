@@ -32,6 +32,17 @@ PIE[ 'attach' ] = function( el ) {
 
 
 /**
+ * Programatically trigger an update to PIE's rendering of a single element.
+ * @param {Element} el
+ */
+PIE[ 'update' ] = function( el ) {
+    if ( PIE.ieDocMode === 9 || ( PIE.ieDocMode < 9 && PIE.supportsVML ) ) {
+        PIE.Element.getInstance( el ).update( 1 );
+    }
+};
+
+
+/**
  * Programatically detach PIE from a single element.
  * @param {Element} el
  */
