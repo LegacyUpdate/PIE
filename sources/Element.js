@@ -398,7 +398,7 @@ PIE.Element = (function() {
                     PIE.Heartbeat.unobserve( update );
                 }
                 // Stop onresize listening
-                PIE.OnResize.unobserve( update );
+                PIE.OnResize.unobserve( handleMoveOrResize );
 
                 // Kill references
                 childRenderers = rootRenderer = boundsInfo = styleInfos = styleInfosArr = el = null;
